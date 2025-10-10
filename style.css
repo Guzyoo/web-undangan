@@ -128,44 +128,25 @@ h3 {
 
 .header-section.card {
   /* Contoh: Atas 50px, Kanan/Kiri 25px, Bawah 30px */
-  padding: 15px 20px;
+  padding: 2px;
 }
 
-/* Kontainer untuk menampung foto dan info mempelai */
-.mempelai-container {
-  display: flex; /* INI KUNCINYA: Membuat elemen di dalamnya berjajar */
-  align-items: center; /* Membuat foto dan teks sejajar di tengah secara vertikal */
-  justify-content: center; /* Posisikan di tengah secara horizontal */
-  gap: 20px; /* Jarak antara foto dan teks */
-  width: 100%; /* Penuhi lebar card */
-}
-
-/* Style untuk Div Foto */
-/* Kontainer untuk menyejajarkan nama dan foto */
-.nama-dan-foto {
-  display: flex; /* Membuat nama dan foto berjajar */
-  justify-content: center; /* Posisikan keduanya di tengah card */
-  align-items: center; /* Sejajarkan secara vertikal */
-  gap: 20px; /* Jarak antara teks nama dan foto */
-  margin: 20px; /* Jarak atas dan bawah dari teks lain */
-}
-
-/* Style untuk foto di sebelah kanan nama */
-.foto-kanan {
+.foto-header {
   width: 350px; /* Lebar foto */
   height: 350px; /* Tinggi foto */
+
+  /* Posisikan di tengah card */
+  margin: 20px auto;
+
   background-image: url("./img/panganten-01.png"); /* Ganti dengan path foto Anda */
   background-size: cover;
   background-position: center;
-  flex-shrink: 0; /* Mencegah foto mengecil */
 }
 
-/* Penyesuaian untuk teks nama */
-.nama-dan-foto h1 {
-  margin: 2px;
-  margin-left: 20px;
-  font-size: 2.2rem; /* Sesuaikan ukuran jika perlu */
-  text-align: center; /* Buat teks rata kanan agar rapi dengan foto */
+/* Penyesuaian untuk nama mempelai */
+.header-section h1 {
+  font-size: 2.5rem;
+  text-align: center;
 }
 /* Style untuk Hitung Mundur */
 #countdown-timer {
@@ -256,20 +237,6 @@ h3 {
   }
   .kotak {
     height: 50%;
-  }
-  .nama-dan-foto {
-    gap: 1px; /* Jarak antara teks nama dan foto */
-  }
-  .teks-nama {
-    margin-left: 10px;
-  }
-  .nama-dan-foto h1 {
-    font-size: 1.6rem; /* Sesuaikan ukuran jika perlu */
-    text-align: center; /* Buat teks rata kanan agar rapi dengan foto */
-  }
-  .foto-kanan {
-    width: 200px; /* Lebar foto */
-    height: 200px; /* Tinggi foto */
   }
   .nama-desktop {
     display: none;
