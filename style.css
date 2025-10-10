@@ -123,6 +123,7 @@ h1,
 h2,
 h3 {
   font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
 }
 
 .header-section.card {
@@ -164,7 +165,7 @@ h3 {
   margin: 2px;
   margin-left: 20px;
   font-size: 2.2rem; /* Sesuaikan ukuran jika perlu */
-  text-align: right; /* Buat teks rata kanan agar rapi dengan foto */
+  text-align: center; /* Buat teks rata kanan agar rapi dengan foto */
 }
 /* Style untuk Hitung Mundur */
 #countdown-timer {
@@ -218,6 +219,9 @@ h3 {
   /* Contoh: Atas 30px, Kanan/Kiri 25px, Bawah 50px */
   padding: 15px 25px;
 }
+.nama-desktop {
+  font-size: xx-large;
+}
 .nama-mobile {
   display: none;
 }
@@ -232,7 +236,6 @@ h3 {
   .cover-section h1 {
     font-size: 2.5rem;
   }
-
   /* Ubah tata letak timer hitung mundur menjadi vertikal */
   #countdown-timer {
     flex-direction: column; /* <-- Ubah dari baris menjadi kolom */
@@ -255,12 +258,14 @@ h3 {
     height: 50%;
   }
   .nama-dan-foto {
-    gap: 5px; /* Jarak antara teks nama dan foto */
+    gap: 1px; /* Jarak antara teks nama dan foto */
+  }
+  .teks-nama {
+    margin-left: 10px;
   }
   .nama-dan-foto h1 {
-    font-size: 1.8rem; /* Sesuaikan ukuran jika perlu */
+    font-size: 1.6rem; /* Sesuaikan ukuran jika perlu */
     text-align: center; /* Buat teks rata kanan agar rapi dengan foto */
-    padding: 10px;
   }
   .foto-kanan {
     width: 200px; /* Lebar foto */
