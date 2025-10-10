@@ -1,282 +1,278 @@
 /* Pengaturan Dasar Body */
 body {
-    margin: 0;
-    font-family: 'Poppins', sans-serif;
-    text-align: center;
-    color: #2d6a4f;
-    background-color: #52b788;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  color: #2d6a4f;
+  background-color: #52b788;
 }
 
 /* Style untuk Sampul Depan */
 .cover-section {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url('./img/nikah.jpg'); /* Ganti dengan URL gambar Anda */
-    background-size: cover;
-    background-position: center 25%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: #fff;
-    z-index: 100;
-    /* TAMBAHKAN INI: Menentukan durasi dan jenis transisi */
-    transition: transform 1s ease-in-out;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("./img/nikah.jpg"); /* Ganti dengan URL gambar Anda */
+  background-size: cover;
+  background-position: center 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  z-index: 100;
+  /* TAMBAHKAN INI: Menentukan durasi dan jenis transisi */
+  transition: transform 1s ease-in-out;
 }
 
 .kotak {
-    width: 100%;
-    position: absolute;
-    bottom: 0;
-    left: 0; /* Tambahkan left: 0 agar pas di kiri */
-    height: 40%;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0; /* Tambahkan left: 0 agar pas di kiri */
+  height: 40%;
 
-    /* Ganti background solid menjadi gradasi linear */
-    background: linear-gradient(
-        to top, /* Arah gradasi dari bawah ke atas */
-        rgba(255, 255, 255, 1) 0%, /* Mulai dengan putih pekat di bawah */
-        rgba(255, 255, 255, 0) 100% /* Menjadi transparan di atas */
-    );
-    z-index: -10;
+  /* Ganti background solid menjadi gradasi linear */
+  background: linear-gradient(to top, /* Arah gradasi dari bawah ke atas */ rgba(255, 255, 255, 1) 0%, /* Mulai dengan putih pekat di bawah */ rgba(255, 255, 255, 0) 100% /* Menjadi transparan di atas */);
+  z-index: -10;
 }
 
 /* TAMBAHKAN CLASS BARU INI: Untuk menggeser sampul ke atas */
 .cover-section.slide-up {
-    transform: translateY(-100%);
+  transform: translateY(-100%);
 }
 
-
 .cover-section h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 3rem;
-    margin: 10px 0;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  margin: 10px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .cover-section p {
-    font-size: 1.2rem;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
 }
 
 .guest-name {
-    font-weight: bold;
-    font-size: 1.5rem;
+  font-weight: bold;
+  font-size: 1.5rem;
 }
 
 #open-invitation {
-    margin-top: 20px;
-    padding: 10px 25px;
-    border: 2px solid white;
-    background-color: transparent;
-    color: white;
-    font-size: 1rem;
-    cursor: pointer;
-    border-radius: 25px;
-    transition: background-color 0.3s, color 0.3s;
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: 2px solid white;
+  background-color: transparent;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: background-color 0.3s, color 0.3s;
 }
 
 #open-invitation:hover {
-    background-color: white;
-    color: #333;
+  background-color: white;
+  color: #333;
 }
 
 /* Class untuk menyembunyikan elemen */
 .hidden {
-    display: none;
+  display: none;
 }
 .hidden-section {
-    opacity: 0;
-    transform: translateY(50px);
-    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
 }
 
 /* Ini adalah keadaan akhir elemen (saat sudah terlihat di layar) */
 /* Opacity jadi 1 (terlihat penuh) dan posisi kembali normal */
 .show-section {
-    opacity: 1;
-    transform: translateY(0);
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* 2. INI BAGIAN YANG KEMUNGKINAN HILANG: */
 /* Ini membuat kontennya TERLIHAT saat class .visible ditambahkan */
 #main-content.visible {
-    opacity: 1;
+  opacity: 1;
 }
 
 /* -- Style untuk Card -- */
 .card {
-    background-color: #d8f3dc;
-    margin: 20px;      
-    border-radius: 15px;    
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    border: 1px solid #dee2e6;
+  background-color: #d8f3dc;
+  margin: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #dee2e6;
 }
-
 
 /* Hapus padding dan border-bottom dari selector lama agar tidak tumpang tindih */
-.header-section, .countdown-section, .event-section, .footer-section {
-    padding: 0; /* Dihapus karena sudah diatur oleh .card */
-    border-bottom: none; /* Dihapus untuk menghilangkan garis pemisah lama */
+.header-section,
+.countdown-section,
+.event-section,
+.footer-section {
+  padding: 0; /* Dihapus karena sudah diatur oleh .card */
+  border-bottom: none; /* Dihapus untuk menghilangkan garis pemisah lama */
 }
 
-h1, h2, h3 {
-    font-family: 'Playfair Display', serif;
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
 }
 
 .header-section.card {
-    /* Contoh: Atas 50px, Kanan/Kiri 25px, Bawah 30px */
-    padding: 15px 20px;
+  /* Contoh: Atas 50px, Kanan/Kiri 25px, Bawah 30px */
+  padding: 15px 20px;
 }
 
 /* Kontainer untuk menampung foto dan info mempelai */
 .mempelai-container {
-    display: flex; /* INI KUNCINYA: Membuat elemen di dalamnya berjajar */
-    align-items: center; /* Membuat foto dan teks sejajar di tengah secara vertikal */
-    justify-content: center; /* Posisikan di tengah secara horizontal */
-    gap: 20px; /* Jarak antara foto dan teks */
-    width: 100%; /* Penuhi lebar card */
+  display: flex; /* INI KUNCINYA: Membuat elemen di dalamnya berjajar */
+  align-items: center; /* Membuat foto dan teks sejajar di tengah secara vertikal */
+  justify-content: center; /* Posisikan di tengah secara horizontal */
+  gap: 20px; /* Jarak antara foto dan teks */
+  width: 100%; /* Penuhi lebar card */
 }
 
 /* Style untuk Div Foto */
 /* Kontainer untuk menyejajarkan nama dan foto */
 .nama-dan-foto {
-    display: flex; /* Membuat nama dan foto berjajar */
-    justify-content: center; /* Posisikan keduanya di tengah card */
-    align-items: center; /* Sejajarkan secara vertikal */
-    gap: 20px; /* Jarak antara teks nama dan foto */
-    margin: 20px 0; /* Jarak atas dan bawah dari teks lain */
+  display: flex; /* Membuat nama dan foto berjajar */
+  justify-content: center; /* Posisikan keduanya di tengah card */
+  align-items: center; /* Sejajarkan secara vertikal */
+  gap: 20px; /* Jarak antara teks nama dan foto */
+  margin: 20px; /* Jarak atas dan bawah dari teks lain */
 }
 
 /* Style untuk foto di sebelah kanan nama */
 .foto-kanan {
-    width: 350px;  /* Lebar foto */
-    height: 350px; /* Tinggi foto */
-    background-image: url('./img/nikah1.png'); /* Ganti dengan path foto Anda */
-    background-size: cover;
-    background-position: center;
-    flex-shrink: 0; /* Mencegah foto mengecil */
+  width: 350px; /* Lebar foto */
+  height: 350px; /* Tinggi foto */
+  background-image: url("./img/panganten-01.png"); /* Ganti dengan path foto Anda */
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0; /* Mencegah foto mengecil */
 }
 
 /* Penyesuaian untuk teks nama */
 .nama-dan-foto h1 {
-    margin: 2px;
-    margin-left: 20px; 
-    font-size: 2.2rem; /* Sesuaikan ukuran jika perlu */
-    text-align: right; /* Buat teks rata kanan agar rapi dengan foto */
+  margin: 2px;
+  margin-left: 20px;
+  font-size: 2.2rem; /* Sesuaikan ukuran jika perlu */
+  text-align: right; /* Buat teks rata kanan agar rapi dengan foto */
 }
 /* Style untuk Hitung Mundur */
 #countdown-timer {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    padding: 5px 40px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 5px 40px;
 }
 
 .timer-box {
-    background-color: #74c69d;
-    color: #fff;
-    padding: 20px;
-    margin: 20px;
-    border-radius: 10px;
-    min-width: 70px;
+  background-color: #74c69d;
+  color: #fff;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  min-width: 70px;
 }
 
 .timer-box span {
-    display: block;
-    font-size: 2rem;
-    font-weight: bold;
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
 }
 
 .event-section {
-    padding: 20px;
+  padding: 20px;
 }
 
 /* Style untuk Tombol Peta */
 .map-button {
-    display: inline-block;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    padding: 10px 20px;
-    background-color: #b7e4c7;
-    color: #1b4332;
-    text-decoration: none;
-    border-radius: 10px;
-    /* Tambahkan ini untuk transisi yang mulus */
-    transition: background-color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #b7e4c7;
+  color: #1b4332;
+  text-decoration: none;
+  border-radius: 10px;
+  /* Tambahkan ini untuk transisi yang mulus */
+  transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 /* Ini adalah efek yang terjadi saat kursor di atas tombol */
 .map-button:hover {
-    background-color: #74c69d; /* Warna sedikit lebih gelap */
-    color: #fff;
-    transform: scale(1.05); /* Sedikit memperbesar tombol */
+  background-color: #74c69d; /* Warna sedikit lebih gelap */
+  color: #fff;
+  transform: scale(1.05); /* Sedikit memperbesar tombol */
 }
 
 .footer-section.card {
-    /* Contoh: Atas 30px, Kanan/Kiri 25px, Bawah 50px */
-    padding: 15px 25px;
+  /* Contoh: Atas 30px, Kanan/Kiri 25px, Bawah 50px */
+  padding: 15px 25px;
 }
 .nama-mobile {
-    display: none;
+  display: none;
 }
 .footer-section.card {
-    position: relative;
+  position: relative;
 }
-.footer-image {
-    height: 150px;
-}
-
 /* Responsive Design */
 
 /* -- Aturan untuk Desain Responsif -- */
 @media (max-width: 768px) {
+  /* Perkecil ukuran font judul di sampul */
+  .cover-section h1 {
+    font-size: 2.5rem;
+  }
 
-    /* Perkecil ukuran font judul di sampul */
-    .cover-section h1 {
-        font-size: 2.5rem;
-    }
+  /* Ubah tata letak timer hitung mundur menjadi vertikal */
+  #countdown-timer {
+    flex-direction: column; /* <-- Ubah dari baris menjadi kolom */
+    align-items: center; /* <-- Pusatkan itemnya */
+    gap: 20px;
+  }
 
-    /* Ubah tata letak timer hitung mundur menjadi vertikal */
-    #countdown-timer {
-        flex-direction: column; /* <-- Ubah dari baris menjadi kolom */
-        align-items: center; /* <-- Pusatkan itemnya */
-        gap: 20px;
-    }
+  /* Pastikan box timer tidak terlalu lebar */
+  .timer-box {
+    width: 80%;
+    padding: 20px;
+  }
 
-    /* Pastikan box timer tidak terlalu lebar */
-    .timer-box {
-        width: 80%;
-        padding: 20px;
-    }
+  /* Perkecil sedikit ukuran font di bagian section */
+  .header-section h1,
+  .footer-section h3 {
+    font-size: 2rem;
+  }
+  .kotak {
+    height: 50%;
+  }
+  .nama-dan-foto {
+    gap: 5px; /* Jarak antara teks nama dan foto */
+  }
+  .nama-dan-foto h1 {
+    font-size: 1.8rem; /* Sesuaikan ukuran jika perlu */
+    text-align: center; /* Buat teks rata kanan agar rapi dengan foto */
+    padding: 10px;
+  }
+  .foto-kanan {
+    width: 200px; /* Lebar foto */
+    height: 200px; /* Tinggi foto */
+  }
+  .nama-desktop {
+    display: none;
+  }
 
-    /* Perkecil sedikit ukuran font di bagian section */
-    .header-section h1, .footer-section h3 {
-        font-size: 2rem;
-    }
-    .kotak {
-        height: 50%;
-    }
-    .nama-dan-foto {
-        gap: 5px; /* Jarak antara teks nama dan foto */
-    }
-    .nama-dan-foto h1 {
-        font-size: 1.8rem; /* Sesuaikan ukuran jika perlu */
-        text-align: center; /* Buat teks rata kanan agar rapi dengan foto */
-    }
-    .foto-kanan {
-        width: 200px;  /* Lebar foto */
-        height: 200px; /* Tinggi foto */
-    }
-    .nama-desktop {
-        display: none;
-    }
-
-    /* Dan tampilkan versi mobile */
-    .nama-mobile {
-        display: block; /* atau 'inline' sesuai kebutuhan */
-        line-height: 1.5; /* Atur jarak antar baris agar tidak terlalu rapat */
-    }
+  /* Dan tampilkan versi mobile */
+  .nama-mobile {
+    display: block; /* atau 'inline' sesuai kebutuhan */
+    line-height: 1.5; /* Atur jarak antar baris agar tidak terlalu rapat */
+  }
 }

@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 
     // --- PENGATURAN & KONFIGURASI ---
-    const weddingDate = new Date('2025-12-25T09:00:00'); // Sesuaikan tanggal pernikahan
+    const weddingDate = new Date('2025-11-06T09:00:00'); // Sesuaikan tanggal pernikahan
 
     // --- FUNGSI-FUNGSI ---
 
